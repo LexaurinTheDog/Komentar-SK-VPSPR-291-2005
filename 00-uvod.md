@@ -36,7 +36,7 @@ Vyhláška neobsahuje poznámky pod čiarou a iné predpisy okrem splnomocňujú
 
 ## Systematika vyhlášky
 
-Vyhláška nie je členená na časti; obsahuje sedemnásť paragrafov s textom (bez § 11) a jednu skupinu ustanovení s nadpisom „Osobitné ustanovenia o špeciálnej správcovskej skúške“. Konsolidované znenie zobrazuje pod týmto nadpisom aj § 9 až § 12, ktoré sa však obsahovo týkajú ďalšieho vzdelávania; komentár ich preto zaraďuje do samostatnej kapitoly.
+Vyhláška nie je členená na časti; obsahuje osemnásť paragrafov s textom (bez § 11) a jednu skupinu ustanovení s nadpisom „Osobitné ustanovenia o špeciálnej správcovskej skúške“. Konsolidované znenie zobrazuje pod týmto nadpisom aj § 9 až § 12, ktoré sa však obsahovo týkajú ďalšieho vzdelávania; komentár ich preto zaraďuje do samostatnej kapitoly.
 
 - **§ 1:** predmet úpravy a legislatívne skratky.
 - **§ 2:** odborná príprava uchádzačov o správcovskú skúšku.
